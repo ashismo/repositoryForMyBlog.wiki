@@ -1,2 +1,2 @@
 Welcome to the repositoryForMyBlog wiki!
-![Check if PMD is installed](file:///D:/ashish/delete/PMD_check.png)
+![Check if PMD is installed](http://www.eclipsezone.com/articles/pmd/images/check_code_pmd.png)
